@@ -84,6 +84,7 @@ app.get("/api/video", async (req, res) => {
     "--max-filesize", "25M",
     "--match-filter", "duration<600",
     "--no-playlist",
+    "--extractor-args", "youtube:player_client=ios,tv,web_safari",
     "-o", out,
     `https://www.youtube.com/watch?v=${id}`
   ];
